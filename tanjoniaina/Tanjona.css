@@ -1,0 +1,59 @@
+#nom {
+    color: #ff7a00;
+    font: size 200px;
+}
+
+.body {
+    padding: 0%;
+}
+
+.div {
+    position: relative;
+    left: 400px;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100%;
+    background: linear-gradient(45deg, #14213d, #f4f4f4, #14213d);
+    margin-bottom: 15px;
+}
+
+.image {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.ti {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.NOS {
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    background: #14213d;
+    padding: 10px;
+    color: #e5e5e5;
+    margin: 40px;
+    width: 30%;
+    justify-content: center;
+    border-radius: 30px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(52deg, #14213d, #e5e5e5, #14213d);
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #14213d;
+    text-align: center;
+    padding: 10px;
+}
