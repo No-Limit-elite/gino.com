@@ -1,0 +1,85 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    line-height 1.6;
+    background-color: hsl(214, 30%, 91%);
+    color: blue;
+    max-width: 800px;
+    margin: 200PX;
+    padding: 50px;
+    background-color: hsl(217, 17%, 85%);
+    color: #3498db;
+    border-radius: 20px;
+    padding: 10px 30px;
+    display: inline-block;
+    text-align: justify;
+    image-orientation: from-image;
+    border: 50px solid blue;
+    border-image: 50px;
+    border-radius: 10%;
+    object-fit: cover;
+    profil-container img {
+        width: 100px;
+        height: 100px;
+    }
+}
+div{
+    background-color: #ff7a00;
+}
+div{
+    background-color: rgb(12, 27, 197);
+    border-radius: 20px;
+    background-origin: padding-box;
+    border-style: double;
+    background-color: #0e26e2;
+}
+h1{color: blue;
+text-align: center;
+border-bottom: 2px solid #3498db;
+padding-bottom: 20px;
+text-transform: uppercase;
+}
+
+h2{
+    color: orange;
+    border-left: 15px;
+    padding-left: 15px;
+    margin-top: 40px;
+}
+
+/*image de profil*/
+img{
+    display: grid;
+    margin: 25px;
+    border-radius: 50%;
+    border: 5px solid #3498fa;
+    box-shadow: 0 4px 8px rgba(0, 13, 251, 0) object-fitcover;
+    list-style-image: -moz-radial-gradient(box-shadow);
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/*information personel*/
+p{
+    background: #f2f5f1;
+    padding: box 10px;
+    margin: 5px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(o,0,1,0);
+}
+strong{
+    color: #ff7a00;
+    min-width: 150px;
+    display: inline-block;
+    text-decoration: double;
+    text-transform: capitalize;
+}
+/*adaptabilité mobile*/
+@media (max-width: 600px) {
+img{
+    width: 10px;
+    height: 50px;
+    border-radius: 50%;
+    }
+}
